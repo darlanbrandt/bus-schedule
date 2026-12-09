@@ -1,6 +1,7 @@
 // Layout raiz: fonte Geist, metadados e cor da barra do navegador.
 import type { Metadata, Viewport } from 'next'
 import { GeistSans } from 'geist/font/sans'
+import { ServiceWorkerRegister } from '@/components/service-worker-register'
 import './globals.css'
 
 export const metadata: Metadata = {
@@ -23,7 +24,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pt-BR" className={GeistSans.variable}>
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">
+        {children}
+        <ServiceWorkerRegister />
+      </body>
     </html>
   )
 }
