@@ -1,15 +1,16 @@
 'use client'
 // Tela principal: recalcula o quadro de partidas sozinha a cada 30s.
-import { Clock, Info } from 'lucide-react'
+import { Clock } from 'lucide-react'
 import { useMemo } from 'react'
 import { useNow } from '@/hooks/use-now'
 import type { ScheduleData } from '@/types/schedule'
 import { buildDepartureBoard } from '@/utils/departures'
-import { formatClock, formatDate } from '@/utils/format'
+import { formatClock } from '@/utils/format'
 import { dayTypeLabel, getDayType, getLocalClock } from '@/utils/time'
 import { EmptyState } from './empty-state'
 import { HighlightCard } from './highlight-card'
 import { OtherDepartures } from './other-departures'
+import { RefreshButton } from './refresh-button'
 
 export function BusBoard({ data }: { data: ScheduleData }) {
   const now = useNow(30_000)
@@ -53,12 +54,7 @@ export function BusBoard({ data }: { data: ScheduleData }) {
         </>
       )}
 
-      {data.source === 'snapshot' && data.fetchedAt && (
-        <p className="mt-auto flex items-center gap-1.5 pt-10 text-xs text-zinc-400 dark:text-zinc-500">
-          <Info className="size-3.5" aria-hidden />
-          Horários salvos em {formatDate(new Date(data.fetchedAt))} (site da empresa indisponível)
-        </p>
-      )}
+      <RefreshButton fetchedAt={data.fetchedAt} isSnapshot={data.source === 'snapshot'} />
     </main>
   )
 }

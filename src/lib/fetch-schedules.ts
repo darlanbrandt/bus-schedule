@@ -9,6 +9,9 @@ import { decodeSchedulePage, parseSchedulePage } from './parse-schedule'
 // mínimo possível no site da empresa (o robots.txt bloqueia robôs).
 export const REVALIDATE_SECONDS = 60 * 60 * 12
 
+// Tag do cache das páginas, usada pelo botão "Atualizar horários".
+export const SCHEDULES_CACHE_TAG = 'schedules'
+
 // Baixa e faz o parse de uma página. Lança erro se o resultado parecer inválido.
 async function fetchLine(code: string, init?: RequestInit): Promise<BusLine[]> {
   const response = await fetch(scheduleUrl(code), init)
@@ -41,7 +44,9 @@ export function getSnapshot(): ScheduleData {
  */
 export async function getSchedules(): Promise<ScheduleData> {
   try {
-    const lines = await fetchAllLines({ next: { revalidate: REVALIDATE_SECONDS } })
+    const lines = await fetchAllLines({
+      next: { revalidate: REVALIDATE_SECONDS, tags: [SCHEDULES_CACHE_TAG] },
+    })
     return { source: 'live', fetchedAt: new Date().toISOString(), lines }
   } catch (error) {
     console.error('Falha ao buscar horários, usando snapshot:', error)
