@@ -29,3 +29,8 @@ Em ambientes com proxy, o fetch do Node precisa de `NODE_USE_ENV_PROXY=1`.
 
 Por enquanto o tipo de dia vem só do dia da semana. Para tratar feriados como domingo,
 alterar `getDayType()` em `src/utils/time.ts`.
+
+## PWA
+
+Ícones gerados a partir de `assets/icon-source.png` com `python3 scripts/generate-icons.py`
+(requer Pillow e numpy). No Android: Chrome → menu → "Adicionar à tela inicial".
