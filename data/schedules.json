@@ -1,0 +1,1158 @@
+{
+  "source": "snapshot",
+  "fetchedAt": "2026-12-09T00:42:38.152Z",
+  "lines": [
+    {
+      "code": "0392",
+      "name": "Forquilhinha/Rodeio via Palmares",
+      "priority": true,
+      "departures": {
+        "weekday": [
+          {
+            "time": "08:40",
+            "markers": []
+          },
+          {
+            "time": "10:50",
+            "markers": []
+          },
+          {
+            "time": "11:50",
+            "markers": []
+          },
+          {
+            "time": "12:25",
+            "markers": []
+          },
+          {
+            "time": "14:25",
+            "markers": []
+          },
+          {
+            "time": "15:10",
+            "markers": []
+          },
+          {
+            "time": "15:55",
+            "markers": []
+          },
+          {
+            "time": "16:35",
+            "markers": []
+          },
+          {
+            "time": "17:25",
+            "markers": []
+          },
+          {
+            "time": "17:55",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "18:35",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "19:10",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "19:30",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "22:25",
+            "markers": []
+          }
+        ],
+        "saturday": [
+          {
+            "time": "10:30",
+            "markers": []
+          },
+          {
+            "time": "11:50",
+            "markers": []
+          },
+          {
+            "time": "13:10",
+            "markers": []
+          }
+        ],
+        "sunday": []
+      }
+    },
+    {
+      "code": "7631",
+      "name": "P. R. Lisboa (Florianópolis)",
+      "priority": false,
+      "departures": {
+        "weekday": [
+          {
+            "time": "06:35",
+            "markers": []
+          },
+          {
+            "time": "06:55",
+            "markers": []
+          },
+          {
+            "time": "07:15",
+            "markers": []
+          },
+          {
+            "time": "07:35",
+            "markers": []
+          },
+          {
+            "time": "07:55",
+            "markers": []
+          },
+          {
+            "time": "08:15",
+            "markers": []
+          },
+          {
+            "time": "08:35",
+            "markers": []
+          },
+          {
+            "time": "09:15",
+            "markers": []
+          },
+          {
+            "time": "10:00",
+            "markers": []
+          },
+          {
+            "time": "10:20",
+            "markers": []
+          },
+          {
+            "time": "10:40",
+            "markers": []
+          },
+          {
+            "time": "11:00",
+            "markers": []
+          },
+          {
+            "time": "11:20",
+            "markers": []
+          },
+          {
+            "time": "11:40",
+            "markers": []
+          },
+          {
+            "time": "12:00",
+            "markers": []
+          },
+          {
+            "time": "12:20",
+            "markers": []
+          },
+          {
+            "time": "12:40",
+            "markers": []
+          },
+          {
+            "time": "13:00",
+            "markers": []
+          },
+          {
+            "time": "13:20",
+            "markers": []
+          },
+          {
+            "time": "13:40",
+            "markers": []
+          },
+          {
+            "time": "14:00",
+            "markers": []
+          },
+          {
+            "time": "14:20",
+            "markers": []
+          },
+          {
+            "time": "14:40",
+            "markers": []
+          },
+          {
+            "time": "15:05",
+            "markers": []
+          },
+          {
+            "time": "15:25",
+            "markers": []
+          },
+          {
+            "time": "15:45",
+            "markers": []
+          },
+          {
+            "time": "16:05",
+            "markers": []
+          },
+          {
+            "time": "16:25",
+            "markers": []
+          },
+          {
+            "time": "16:40",
+            "markers": []
+          },
+          {
+            "time": "16:50",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "17:00",
+            "markers": []
+          },
+          {
+            "time": "17:10",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "17:20",
+            "markers": []
+          },
+          {
+            "time": "17:30",
+            "markers": []
+          },
+          {
+            "time": "17:40",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "17:45",
+            "markers": []
+          },
+          {
+            "time": "18:00",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "18:10",
+            "markers": []
+          },
+          {
+            "time": "18:30",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "18:45",
+            "markers": []
+          },
+          {
+            "time": "19:10",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "19:30",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "19:45",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "20:25",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "21:05",
+            "markers": []
+          },
+          {
+            "time": "21:50",
+            "markers": [
+              "R"
+            ]
+          }
+        ],
+        "saturday": [
+          {
+            "time": "06:50",
+            "markers": []
+          },
+          {
+            "time": "07:25",
+            "markers": []
+          },
+          {
+            "time": "08:10",
+            "markers": []
+          },
+          {
+            "time": "08:45",
+            "markers": []
+          },
+          {
+            "time": "09:30",
+            "markers": []
+          },
+          {
+            "time": "10:05",
+            "markers": []
+          },
+          {
+            "time": "10:40",
+            "markers": []
+          },
+          {
+            "time": "11:10",
+            "markers": []
+          },
+          {
+            "time": "11:40",
+            "markers": []
+          },
+          {
+            "time": "12:00",
+            "markers": []
+          },
+          {
+            "time": "12:35",
+            "markers": []
+          },
+          {
+            "time": "13:00",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "13:25",
+            "markers": []
+          },
+          {
+            "time": "14:00",
+            "markers": []
+          },
+          {
+            "time": "14:45",
+            "markers": []
+          },
+          {
+            "time": "15:20",
+            "markers": []
+          },
+          {
+            "time": "16:05",
+            "markers": []
+          },
+          {
+            "time": "17:10",
+            "markers": []
+          },
+          {
+            "time": "17:30",
+            "markers": []
+          },
+          {
+            "time": "18:15",
+            "markers": []
+          },
+          {
+            "time": "18:50",
+            "markers": []
+          },
+          {
+            "time": "19:35",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "20:10",
+            "markers": [
+              "R"
+            ]
+          }
+        ],
+        "sunday": [
+          {
+            "time": "06:30",
+            "markers": []
+          },
+          {
+            "time": "07:50",
+            "markers": []
+          },
+          {
+            "time": "09:50",
+            "markers": []
+          },
+          {
+            "time": "11:10",
+            "markers": []
+          },
+          {
+            "time": "12:30",
+            "markers": []
+          },
+          {
+            "time": "13:50",
+            "markers": []
+          },
+          {
+            "time": "14:40",
+            "markers": []
+          },
+          {
+            "time": "15:50",
+            "markers": []
+          },
+          {
+            "time": "17:10",
+            "markers": []
+          },
+          {
+            "time": "18:30",
+            "markers": [
+              "R"
+            ]
+          },
+          {
+            "time": "19:10",
+            "markers": []
+          }
+        ]
+      }
+    },
+    {
+      "code": "0763",
+      "name": "Los Angeles via Palmares",
+      "priority": true,
+      "departures": {
+        "weekday": [
+          {
+            "time": "12:20",
+            "markers": []
+          },
+          {
+            "time": "15:00",
+            "markers": []
+          },
+          {
+            "time": "16:50",
+            "markers": []
+          },
+          {
+            "time": "18:45",
+            "markers": []
+          }
+        ],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    {
+      "code": "7632",
+      "name": "Zenaide via Ceniro Martins",
+      "priority": false,
+      "departures": {
+        "weekday": [
+          {
+            "time": "10:00",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "11:00",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "11:30",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "12:00",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "12:30",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "13:00",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "14:00",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "14:30",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "15:00",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "15:25",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "15:50",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "16:15",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "16:40",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "17:05",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "17:30",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "17:50",
+            "markers": [
+              "KR"
+            ]
+          },
+          {
+            "time": "18:00",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "18:10",
+            "markers": [
+              "SMR"
+            ]
+          },
+          {
+            "time": "18:30",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "18:50",
+            "markers": [
+              "SMR"
+            ]
+          },
+          {
+            "time": "19:10",
+            "markers": [
+              "SMR"
+            ]
+          },
+          {
+            "time": "19:50",
+            "markers": [
+              "SMR"
+            ]
+          },
+          {
+            "time": "20:20",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "21:15",
+            "markers": [
+              "SMR"
+            ]
+          },
+          {
+            "time": "22:35",
+            "markers": [
+              "KR"
+            ]
+          }
+        ],
+        "saturday": [
+          {
+            "time": "10:55",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "11:40",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "12:50",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "13:35",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "15:30",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "16:15",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "17:00",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "17:20",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "18:05",
+            "markers": [
+              "SM"
+            ]
+          },
+          {
+            "time": "19:10",
+            "markers": [
+              "SMR"
+            ]
+          },
+          {
+            "time": "19:55",
+            "markers": [
+              "SMR"
+            ]
+          },
+          {
+            "time": "21:00",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "22:50",
+            "markers": [
+              "K"
+            ]
+          }
+        ],
+        "sunday": [
+          {
+            "time": "07:30",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "09:30",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "12:00",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "14:00",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "16:30",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "17:40",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "18:20",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "20:20",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "20:40",
+            "markers": [
+              "K"
+            ]
+          },
+          {
+            "time": "22:30",
+            "markers": [
+              "K"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "0131",
+      "name": "Ceniro Martins (via Jardim das Palmeiras) (131)",
+      "priority": false,
+      "departures": {
+        "weekday": [
+          {
+            "time": "16:30",
+            "markers": []
+          },
+          {
+            "time": "16:55",
+            "markers": []
+          },
+          {
+            "time": "19:30",
+            "markers": []
+          }
+        ],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    {
+      "code": "0039",
+      "name": "Forquilhas via Los Angeles",
+      "priority": true,
+      "departures": {
+        "weekday": [
+          {
+            "time": "05:40",
+            "markers": [
+              "C"
+            ]
+          },
+          {
+            "time": "07:10",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "08:00",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "08:50",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "09:40",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "10:30",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "11:20",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "11:45",
+            "markers": [
+              "C"
+            ]
+          },
+          {
+            "time": "12:00",
+            "markers": [
+              "VF",
+              "EXTRA"
+            ]
+          },
+          {
+            "time": "12:10",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "13:00",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "13:50",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "14:40",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "15:30",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "15:55",
+            "markers": [
+              "C",
+              "EXTRA"
+            ]
+          },
+          {
+            "time": "16:20",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "17:00",
+            "markers": [
+              "VF",
+              "EXTRA"
+            ]
+          },
+          {
+            "time": "17:10",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "17:25",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "17:40",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "18:00",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "18:15",
+            "markers": [
+              "C"
+            ]
+          },
+          {
+            "time": "18:35",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "19:00",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "19:40",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "20:40",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "21:40",
+            "markers": [
+              "C"
+            ]
+          },
+          {
+            "time": "22:00",
+            "markers": [
+              "LL"
+            ]
+          },
+          {
+            "time": "22:15",
+            "markers": [
+              "LL"
+            ]
+          },
+          {
+            "time": "23:10",
+            "markers": [
+              "LL"
+            ]
+          },
+          {
+            "time": "24:00",
+            "markers": [
+              "LL"
+            ]
+          },
+          {
+            "time": "24:30",
+            "markers": [
+              "LL"
+            ]
+          }
+        ],
+        "saturday": [
+          {
+            "time": "09:00",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "11:25",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "12:20",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "13:20",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "14:10",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "15:05",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "16:00",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "16:50",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "17:50",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "18:40",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "19:40",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "20:40",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "22:00",
+            "markers": [
+              "LL"
+            ]
+          },
+          {
+            "time": "23:10",
+            "markers": [
+              "LL"
+            ]
+          }
+        ],
+        "sunday": [
+          {
+            "time": "07:15",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "09:15",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "11:45",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "13:45",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "16:15",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "17:30",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "18:15",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "20:05",
+            "markers": [
+              "LA"
+            ]
+          },
+          {
+            "time": "21:00",
+            "markers": [
+              "LL"
+            ]
+          },
+          {
+            "time": "23:10",
+            "markers": [
+              "LL"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
