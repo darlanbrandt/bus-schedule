@@ -6,6 +6,9 @@ import './globals.css'
 export const metadata: Metadata = {
   title: 'Próximo ônibus · TICEN',
   description: 'Próximos ônibus saindo do TICEN nos próximos 30 minutos.',
+  applicationName: 'Ônibus',
+  // Modo app no iPhone também (no Android quem cuida disso é o manifest).
+  appleWebApp: { capable: true, title: 'Ônibus', statusBarStyle: 'default' },
 }
 
 export const viewport: Viewport = {
