@@ -1,5 +1,6 @@
 // Busca dos horários no servidor, com cache longo e fallback para o
 // snapshot commitado em data/schedules.json.
+import { unstable_cache } from 'next/cache'
 import type { BusLine, ScheduleData } from '@/types/schedule'
 import snapshot from '../../data/schedules.json'
 import { LINE_CODES, scheduleUrl } from './lines'
@@ -39,15 +40,28 @@ export function getSnapshot(): ScheduleData {
 }
 
 /**
- * Dados para a página: tenta o site (com cache do Next) e, se qualquer
+ * Leitura ao vivo com cache de 12h (compartilhado pela página e pela API).
+ * A hora da leitura fica guardada junto com os horários, para que
+ * "fetchedAt" diga quando a Insular foi lida de fato, e não quando a
+ * resposta foi montada. Erros não entram no cache.
+ */
+const getLiveSchedules = unstable_cache(
+  async () => {
+    const lines = await fetchAllLines({ cache: 'no-store' })
+    return { lines, fetchedAt: new Date().toISOString() }
+  },
+  ['live-schedules-v1'],
+  { revalidate: REVALIDATE_SECONDS, tags: [SCHEDULES_CACHE_TAG] },
+)
+
+/**
+ * Dados para a página e para a API: tenta o site (com cache) e, se qualquer
  * página falhar, usa o snapshot inteiro para não misturar versões.
  */
 export async function getSchedules(): Promise<ScheduleData> {
   try {
-    const lines = await fetchAllLines({
-      next: { revalidate: REVALIDATE_SECONDS, tags: [SCHEDULES_CACHE_TAG] },
-    })
-    return { source: 'live', fetchedAt: new Date().toISOString(), lines }
+    const { lines, fetchedAt } = await getLiveSchedules()
+    return { source: 'live', fetchedAt, lines }
   } catch (error) {
     console.error('Falha ao buscar horários, usando snapshot:', error)
     return getSnapshot()
